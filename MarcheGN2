@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marché GN - Guinée</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- Icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-store"></i>
+            <span>MARCHÉ GN</span>
+        </div>
+        <div class="balance">
+            <i class="fas fa-wallet"></i>
+            <span>0 GNF</span>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="tabs">
+        <button class="tab active" onclick="showSection('accueil')">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </button>
+        <button class="tab" onclick="showSection('vendre')">
+            <i class="fas fa-plus-circle"></i>
+            <span>Vendre</span>
+        </button>
+        <button class="tab" onclick="showSection('compte')">
+            <i class="fas fa-user"></i>
+            <span>Compte</span>
+        </button>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <!-- Section Accueil -->
+        <section id="accueil" class="section active">
+            <h2><i class="fas fa-fire"></i> Tendances</h2>
+            
+            <!-- Annonces -->
+            <div class="annonces">
+                <!-- Annonce 1 -->
+                <div class="annonce">
+                    <div class="annonce-img">📱</div>
+                    <div class="annonce-content">
+                        <h3>Samsung A10</h3>
+                        <p>Presque neuf, 4Go RAM</p>
+                        <div class="annonce-footer">
+                            <span class="prix">1.2M GNF</span>
+                            <button class="btn-contact" onclick="appeler('621XXXXXX')">
+                                <i class="fas fa-phone"></i> Appeler
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Annonce 2 -->
+                <div class="annonce">
+                    <div class="annonce-img">🥑</div>
+                    <div class="annonce-content">
+                        <h3>Avocats Frais</h3>
+                        <p>Récolte du jour, 10kg</p>
+                        <div class="annonce-footer">
+                            <span class="prix">150K GNF</span>
+                            <button class="btn-contact" onclick="appeler('622XXXXXX')">
+                                <i class="fas fa-phone"></i> Appeler
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Vendre -->
+        <section id="vendre" class="section">
+            <h2><i class="fas fa-tags"></i> Votre produit</h2>
+            
+            <div class="form-vendre">
+                <input type="text" id="titre" placeholder="Titre de l'annonce" class="input">
+                <textarea id="description" placeholder="Description" class="input" rows="3"></textarea>
+                <input type="number" id="prix" placeholder="Prix en GNF" class="input">
+                <input type="tel" id="telephone" placeholder="Votre téléphone" class="input">
+                
+                <div class="info-paiement">
+                    <p><i class="fas fa-info-circle"></i> Publication : <strong>5 000 GNF</strong></p>
+                    <p>Visible 30 jours</p>
+                </div>
+                
+                <button class="btn-publier" onclick="publierAnnonce()">
+                    <i class="fas fa-check"></i> PUBLIER (5 000 GNF)
+                </button>
+            </div>
+        </section>
+
+        <!-- Section Compte -->
+        <section id="compte" class="section">
+            <h2><i class="fas fa-user-circle"></i> Mon compte</h2>
+            
+            <div class="compte-info">
+                <div class="compte-item">
+                    <i class="fas fa-receipt"></i>
+                    <span>Mes annonces</span>
+                    <span class="badge">0</span>
+                </div>
+                
+                <div class="compte-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <span>Revenus</span>
+                    <span class="badge">0 GNF</span>
+                </div>
+                
+                <div class="compte-item" onclick="payer()">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Paiement Mobile Money</span>
+                    <span class="arrow">›</span>
+                </div>
+                
+                <div class="compte-item">
+                    <i class="fas fa-headset"></i>
+                    <span>Support : 621-00-00-00</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
